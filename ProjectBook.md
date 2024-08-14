@@ -1,4 +1,4 @@
-The Project Book page contains the structure of the scenes by Chapters and Scenes, and one Editor for the Scene content.
+The Project Book page contains the structure of the Scenes by Chapters and Plots, and one Editor for the Scene content.
 
 > ![Project Book](https://github.com/sitMCella/book-advisor/wiki/images/ProjectBook1.png)
 
@@ -8,11 +8,11 @@ The Navigation Bar on the left side provides the links to the Project page, the 
 
 ## Project Book
 
-The Project Book contains the structure of the scenes by Chapters and Scenes, and one Editor for the Scene content.
+The Project Book contains the structure of the Scenes by Chapters and Plots, and one Editor for the Scene content.
 
 ### Scenes Panel
 
-The Scenes Panel on the left side contains the list of the Scenes grouped by Chapter and Plot.
+The Scenes Panel on the left side contains the list of the Scenes grouped by Chapters and Plots.
 
 Select one Scene from the Scenes Panel for the Scene Editor to load the Scene content.
 
